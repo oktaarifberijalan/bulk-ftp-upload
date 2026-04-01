@@ -1,0 +1,44 @@
+# Environment & Credentials
+.env-credftp
+.env
+.env.local
+.env.*.local
+
+# Logs
+upload.log
+*.log
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor & IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+.editorconfig
+
+# Node (if used for tooling)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+*~
+
+# Project specific
+/temp
+/tmp
+/uploads
